@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "BudgetApp",
+    "slug": "budget-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "budgetapp",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#007AFF"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "sounds": ["default"]
+        }
+      ],
+      "expo-router",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow BudgetApp to use Face ID"
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.budgetapp.mobile",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Allow BudgetApp to authenticate using Face ID",
+        "UIRequiredDeviceCapabilities": ["arm64"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#007AFF"
+      },
+      "package": "com.budgetapp.mobile",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "apiUrl": "http://localhost:3000",
+      "aiApiUrl": "http://localhost:3001",
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    }
+  }
+}

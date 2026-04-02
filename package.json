@@ -1,0 +1,71 @@
+{
+  "name": "budget-app",
+  "version": "1.0.0",
+  "description": "A comprehensive personal finance management mobile app",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "type-check": "tsc --noEmit",
+    "prebuild": "expo prebuild --clean",
+    "build:android": "eas build --platform android",
+    "build:ios": "eas build --platform ios"
+  },
+  "dependencies": {
+    "expo": "^51.0.0",
+    "expo-router": "^3.0.0",
+    "expo-splash-screen": "^0.27.0",
+    "expo-status-bar": "^1.13.0",
+    "expo-sqlite": "^14.0.0",
+    "expo-notifications": "^0.27.0",
+    "expo-local-authentication": "^14.0.0",
+    "expo-camera": "^14.0.0",
+    "react": "18.2.0",
+    "react-native": "^0.74.0",
+    "react-native-gesture-handler": "^2.14.0",
+    "react-native-reanimated": "^3.10.0",
+    "react-native-safe-area-context": "^4.8.0",
+    "react-native-screens": "^3.29.0",
+    "@react-navigation/native": "^6.1.0",
+    "@react-navigation/bottom-tabs": "^6.5.0",
+    "@react-navigation/drawer": "^6.6.0",
+    "react-native-chart-kit": "^6.12.0",
+    "redux": "^4.2.1",
+    "react-redux": "^8.1.3",
+    "redux-thunk": "^2.4.2",
+    "@reduxjs/toolkit": "^1.9.7",
+    "date-fns": "^3.0.0",
+    "axios": "^1.6.0",
+    "lodash": "^4.17.21",
+    "@react-native-async-storage/async-storage": "^1.21.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.73.0",
+    "@types/jest": "^29.5.0",
+    "typescript": "^5.3.0",
+    "jest": "^29.7.0",
+    "@testing-library/react-native": "^12.4.0",
+    "eslint": "^8.55.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react-native": "^4.1.0",
+    "prettier": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "budget",
+    "expense-tracker",
+    "personal-finance",
+    "mobile-app",
+    "react-native",
+    "expo"
+  ]
+}
