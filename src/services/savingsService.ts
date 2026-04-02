@@ -156,7 +156,6 @@ export const savingsService = {
     completedGoalsCount: number;
     totalTargeted: number;
   }> {
-    const db = getDatabase();
     const goals = await this.getGoals(userId);
     const activeGoals = await this.getActiveGoals(userId);
     const totalSavings = await this.getTotalSavings(userId);

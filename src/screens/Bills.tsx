@@ -4,7 +4,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { RootState, AppDispatch } from '@store/index';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { billService } from '@services/billService';
-import { setBills, updateBill } from '@store/slices/billSlice';
+import { setBills } from '@store/slices/billSlice';
 import DateTimePicker from '@react-native-community/datetimepicker';
 
 const BillsScreen = () => {
@@ -110,7 +110,9 @@ const BillsScreen = () => {
               : new Date(item.dueDate).toLocaleDateString()}
           </Text>
         </View>
-        <View style={styles.billAmount}>${item.amount.toFixed(2)}</View>
+        <View style={styles.billAmount}>
+          <Text>${item.amount.toFixed(2)}</Text>
+        </View>
         <TouchableOpacity
           style={styles.billCheckbox}
           onPress={() => handleMarkAsPaid(item.id)}

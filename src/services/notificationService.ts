@@ -179,6 +179,7 @@ export const notificationService = {
   },
 
   // Setup notification listener
+  // eslint-disable-next-line no-unused-vars
   setupNotificationListener(onNotification: (notification: Notifications.Notification) => void): () => void {
     const subscription = Notifications.addNotificationResponseReceivedListener((response) => {
       onNotification(response.notification);

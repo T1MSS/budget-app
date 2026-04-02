@@ -12,7 +12,6 @@ import BudgetScreen from './Budget';
 import SavingsScreen from './Savings';
 import BillsScreen from './Bills';
 import AIAssistantScreen from './AIAssistant';
-import SettingsScreen from './Settings';
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();

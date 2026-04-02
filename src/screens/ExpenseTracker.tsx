@@ -7,7 +7,6 @@ import {
   TouchableOpacity,
   TextInput,
   Modal,
-  FlatList,
   Alert,
   RefreshControl,
 } from 'react-native';
@@ -24,6 +23,7 @@ const ExpenseTrackerScreen = () => {
   const [userId] = useState('default-user');
   const [modalVisible, setModalVisible] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
+  // eslint-disable-next-line no-unused-vars
   const [loading, setLoading] = useState(true);
 
   const expenses = useSelector((state: RootState) => state.expenses.expenses);

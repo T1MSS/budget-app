@@ -90,7 +90,6 @@ export const billService = {
 
   // Get bills needing reminders
   async getBillsNeedingReminders(userId: string): Promise<Bill[]> {
-    const db = getDatabase();
     const bills = await this.getUpcomingBills(userId, 30);
     const now = new Date();
 
@@ -185,7 +184,6 @@ export const billService = {
     upcomingCount: number;
     overdueCount: number;
   }> {
-    const db = getDatabase();
     const unpaid = await this.getUnpaidBills(userId);
     const paid = await this.getPaidBills(userId);
     const upcoming = await this.getUpcomingBills(userId, 7);

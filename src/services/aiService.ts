@@ -215,7 +215,7 @@ Weekly Financial Summary:
 
 Top Spending Categories:
 ${Object.entries(expenses.byCategory)
-  .filter(([_, amount]) => amount > 0)
+  .filter(([, amount]) => amount > 0)
   .sort((a, b) => b[1] - a[1])
   .slice(0, 3)
   .map(([category, amount]) => `- ${category}: $${amount.toFixed(2)}`)
