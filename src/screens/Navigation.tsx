@@ -98,8 +98,10 @@ export default function Navigation() {
   return (
     <NavigationContainer>
       <Tab.Navigator
-        screenOptions={tabScreenOptions}
-        sceneOptions={{ lazy: false }}
+        screenOptions={(props) => ({
+          ...tabScreenOptions(props),
+          lazy: false,
+        })}
       >
         <Tab.Screen
           name="Dashboard"

@@ -1,5 +1,5 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { Budget } from '@types/index';
+import { Budget } from '@types';
 
 interface BudgetState {
   budget: Budget | null;

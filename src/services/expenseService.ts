@@ -1,7 +1,7 @@
 import { getDatabase } from './database';
-import { Expense, ExpenseSummary, ExpenseCategory } from '@types/index';
+import { Expense, ExpenseSummary, ExpenseCategory } from '@types';
 import { v4 as uuidv4 } from 'uuid';
-import { startOfWeek, endOfWeek, isWithinInterval } from 'date-fns';
+import { startOfWeek, endOfWeek } from 'date-fns';
 
 export const expenseService = {
   // Create a new expense
@@ -218,7 +218,7 @@ export const expenseService = {
         `SELECT SUM(amount) as total FROM expenses 
          WHERE user_id = ? AND date >= ? AND date <= ?`,
         [userId, startDate.toISOString(), weekEnd.toISOString()]
-      );
+      ) as any;
 
       data.push({
         week: `Week ${weeks - i}`,

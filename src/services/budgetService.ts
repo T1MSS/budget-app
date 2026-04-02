@@ -1,5 +1,5 @@
 import { getDatabase } from './database';
-import { Budget } from '@types/index';
+import { Budget } from '@types';
 import { v4 as uuidv4 } from 'uuid';
 import { startOfWeek, endOfWeek } from 'date-fns';
 import { expenseService } from './expenseService';
@@ -17,7 +17,7 @@ export const budgetService = {
     const existing = await db.getFirstAsync(
       `SELECT * FROM budget WHERE user_id = ? AND start_date = ?`,
       [userId, startDate.toISOString()]
-    );
+    ) as any;
 
     if (existing) {
       await db.runAsync(

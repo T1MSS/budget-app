@@ -143,6 +143,7 @@ const BudgetScreen = () => {
               width={width - 40}
               height={250}
               yAxisLabel="$"
+              yAxisSuffix=""
               chartConfig={{
                 backgroundColor: '#fff',
                 backgroundGradientFrom: '#fff',

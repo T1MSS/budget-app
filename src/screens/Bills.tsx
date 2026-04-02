@@ -8,7 +8,7 @@ import { setBills, updateBill } from '@store/slices/billSlice';
 import DateTimePicker from '@react-native-community/datetimepicker';
 
 const BillsScreen = () => {
-  const dispatch = useDispatch<AppDispatcher>();
+  const dispatch = useDispatch<AppDispatch>();
   const [userId] = useState('default-user');
   const [modalVisible, setModalVisible] = useState(false);
   const [refreshing, setRefreshing] = useState(false);

@@ -17,7 +17,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import DateTimePicker from '@react-native-community/datetimepicker';
 import { expenseService } from '@services/expenseService';
 import { setExpenses, addExpense } from '@store/slices/expenseSlice';
-import { ExpenseCategory } from '@types/index';
+import { ExpenseCategory } from '@types';
 
 const ExpenseTrackerScreen = () => {
   const dispatch = useDispatch<AppDispatch>();
@@ -100,7 +100,7 @@ const ExpenseTrackerScreen = () => {
     setShowDatePicker(false);
   };
 
-  const categoryIcons: Record<ExpenseCategory, string> = {
+  const categoryIcons = {
     food: 'restaurant',
     transportation: 'car',
     entertainment: 'film',
@@ -109,7 +109,7 @@ const ExpenseTrackerScreen = () => {
     shopping: 'bag',
     education: 'book',
     other: 'ellipsis-horizontal',
-  };
+  } as const satisfies Record<ExpenseCategory, string>;
 
   return (
     <View style={styles.container}>

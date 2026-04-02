@@ -1,5 +1,5 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { AIInsight, SpendingPattern } from '@types/index';
+import { AIInsight, SpendingPattern } from '@types';
 
 interface InsightState {
   insights: AIInsight[];

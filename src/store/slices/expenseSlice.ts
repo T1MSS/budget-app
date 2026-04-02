@@ -1,5 +1,5 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { Expense } from '@types/index';
+import { Expense } from '@types';
 
 interface ExpenseState {
   expenses: Expense[];

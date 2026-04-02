@@ -1,5 +1,5 @@
 import { getDatabase } from './database';
-import { SavingsGoal } from '@types/index';
+import { SavingsGoal } from '@types';
 import { v4 as uuidv4 } from 'uuid';
 
 export const savingsService = {
@@ -87,7 +87,7 @@ export const savingsService = {
     const goal = await db.getFirstAsync(
       `SELECT current_amount FROM savings_goals WHERE id = ?`,
       [goalId]
-    );
+    ) as any;
 
     if (goal) {
       const newAmount = goal.current_amount + amount;
@@ -115,7 +115,7 @@ export const savingsService = {
     const goal = await db.getFirstAsync(
       `SELECT current_amount, target_amount FROM savings_goals WHERE id = ?`,
       [goalId]
-    );
+    ) as any;
 
     if (!goal) return 0;
     return (goal.current_amount / goal.target_amount) * 100;
@@ -127,7 +127,7 @@ export const savingsService = {
     const result = await db.getFirstAsync(
       `SELECT SUM(current_amount) as total FROM savings_goals WHERE user_id = ?`,
       [userId]
-    );
+    ) as any;
 
     return result?.total || 0;
   },

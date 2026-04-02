@@ -1,5 +1,5 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { Bill } from '@types/index';
+import { Bill } from '@types';
 
 interface BillState {
   bills: Bill[];

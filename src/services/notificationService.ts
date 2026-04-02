@@ -63,8 +63,7 @@ export const notificationService = {
           badge: 1,
         },
         trigger: {
-          type: 'date',
-          date,
+          date: date as Date,
         },
       });
       return notificationId;

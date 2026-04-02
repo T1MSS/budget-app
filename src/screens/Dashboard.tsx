@@ -204,7 +204,7 @@ const DashboardScreen = () => {
           </View>
           <View style={styles.chartContainer}>
             <PieChart
-              data={chartData}
+              data={chartData as any}
               width={width - 40}
               height={200}
               chartConfig={{
@@ -230,7 +230,7 @@ const DashboardScreen = () => {
             <Ionicons name="sparkles" size={24} color="#FFB300" />
           </View>
           {insights.insights.slice(0, 2).map((insight) => (
-            <View key={insight.id} style={[styles.insightRow, { borderLeftColor: this.getSeverityColor(insight.severity), borderLeftWidth: 4 }]}>
+            <View key={insight.id} style={[styles.insightRow, { borderLeftColor: getSeverityColor(insight.severity), borderLeftWidth: 4 }]}>
               <Text style={styles.insightTitle}>{insight.title}</Text>
               <Text style={styles.insightMessage}>{insight.message}</Text>
               {insight.suggestedAction && (

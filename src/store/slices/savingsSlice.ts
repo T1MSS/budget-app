@@ -1,5 +1,5 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { SavingsGoal } from '@types/index';
+import { SavingsGoal } from '@types';
 
 interface SavingsState {
   goals: SavingsGoal[];

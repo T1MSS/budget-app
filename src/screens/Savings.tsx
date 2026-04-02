@@ -245,7 +245,7 @@ const SavingsScreen = () => {
                         priority === 'short-term' && styles.priorityButtonTextActive,
                       ]}
                     >
-                      Short-term (0-<1 year)
+                      Short-term (0-1 year)
                     </Text>
                   </TouchableOpacity>
                   <TouchableOpacity

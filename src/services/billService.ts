@@ -1,5 +1,5 @@
 import { getDatabase } from './database';
-import { Bill } from '@types/index';
+import { Bill } from '@types';
 import { v4 as uuidv4 } from 'uuid';
 import { differenceInDays } from 'date-fns';
 
@@ -173,7 +173,7 @@ export const billService = {
       `SELECT SUM(amount) as total FROM bills 
        WHERE user_id = ? AND due_date >= ? AND due_date <= ?`,
       [userId, startDate.toISOString(), endDate.toISOString()]
-    );
+    ) as any;
 
     return result?.total || 0;
   },
